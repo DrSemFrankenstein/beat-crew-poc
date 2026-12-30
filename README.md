@@ -6,7 +6,7 @@
 
 После первого push в `main`:
 
-1. В репозитории: **Settings → Pages → Build and deployment → Source: GitHub Actions** (если ещё не выбрано).
+1. Один раз: **Settings → Pages → Build and deployment → Source: Deploy from a branch** → branch **`gh-pages`** → folder **`/ (root)`**. Сохрани.
 2. Дождись зелёного workflow **Deploy to GitHub Pages** (вкладка Actions).
 3. Открой:
 
